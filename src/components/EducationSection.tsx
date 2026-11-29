@@ -7,7 +7,7 @@ export const EducationSection = () => {
       degree: "B.E Production Engineering",
       institution: "PSG College of Technology, Coimbatore",
       year: "Pursuing",
-      grade: "7.065 GPA",
+      grade: "7.25 GPA",
       status: "current"
     },
     {
